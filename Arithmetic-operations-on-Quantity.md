@@ -18,7 +18,7 @@ In pseudo-code: `A.to(commonUnit).getValue()` ≈ `B.to(commonUnit).getValue()`
 
 **Note:** A _is equal to_ B implies that A _is equivalent to_ B. But the converse is not necessarily true: A _is equivalent to_ B does not imply that A _is equal to_ B.
 
-**Example:** 2 km _is equivalent_ to 2000 m. But 2 km _is not equal_ to 2000 m.
+**Example:** 2 km _is equivalent_ to 2000 m. But 2 km _is not equal_ to 2000 m in the usual sense of Java `Object.equals(Object)`. For the remaining of this page, the Java sense of `equals` will not be used.
 
 
 ## 3. Specification requirement
