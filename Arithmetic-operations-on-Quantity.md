@@ -32,6 +32,16 @@ The Units of Measurement API 2.0 (JSR 385) SHALL describe all `Quantity` arithme
 
 The specification of `Quantity` arithmetic operations SHALL be consistent with arithmetic laws. For example `Quantity.add(Quantity)` shall be defined in such a way that A + B _is equivalent to_ B + A (addition commutativity) for any quantities, even if their units of measurement are not the same (issue [#99](https://github.com/unitsofmeasurement/unit-api/issues/99)).
 
+**Example:** [mean kinetic energy](https://en.wikipedia.org/wiki/Thermodynamic_temperature#The_nature_of_kinetic_energy,_translational_motion,_and_temperature) in joules (J) is related to kinetic temperature in kelvins (K) by E = 1.5\*k\*T where _k_ ≈ 1.38E−23 J/K. One may want to compute the total kinetic energy of two systems (the nature of _N_ below is not the purpose of this discussion):
+
+> E₁ + E₂ = (N\*k\*T₁) + (N\*k\*T₂)
+
+If we can rely on arithmetic laws, it is safe to reorganize the equation as below in order to save two multiplications:
+
+> E₁ + E₂ = (N\*k) \* (T₁ + T₂)
+
+But if we can not rely on distributivity or other arithmetic laws, then re-arranging the equation as above have unpredictable consequences. Those two equations may produce different results, and it may even be difficult for the user to determine which one is correct.
+
 
 ## 5. Elimination of arithmetically inconsistent rules
 
@@ -57,7 +67,7 @@ Alternatives rules can be proposed. If we can not find arithmetic laws violated 
 
 Acknowledge that the consequence of applying arithmetically consistent operations _without API change_ is that 1°C + 2°C = 276.15°C and 2×3°C = 279.15°C. Acknowledge that there is no arithmetically consistent alternative found so far. Acknowledge that even if counter-intuitive, this is an unavoidable mathematical consequence _unless we change the API_.
 
-**Note:** while counter-intuitive, above-cited consequences on temperature measurements are actually consistent with thermodynamic laws.
+**Note:** while counter-intuitive, above-cited consequences on temperature measurements are actually consistent with thermodynamic laws. For example thermodynamic equations work with temperatures in Kelvin, not in Celsius. So the temperature have to be converted in Kelvin before to be used in an equation like E = 1.5\*k\*T (section 4 above) in order to be physically valid.
 
 
 ## 8. How to reduce surprise for the users
