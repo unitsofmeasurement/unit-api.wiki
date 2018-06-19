@@ -18,6 +18,8 @@ In pseudo-code: `A.to(commonUnit).getValue()` ≈ `B.to(commonUnit).getValue()`
 
 **Note:** A _is equal to_ B implies that A _is equivalent to_ B. But the converse is not necessarily true: A _is equivalent to_ B does not imply that A _is equal to_ B.
 
+**Example:** 2 km _is equivalent_ to 2000 m. But 2 km _is not equal_ to 2000 m.
+
 
 ## 3. Specification requirement
 
@@ -35,25 +37,25 @@ The specification of `Quantity` arithmetic operations SHALL be consistent with a
 
 `A.add(B)` operations defined by the following rules can be shown to be in violation with arithmetic laws when A and B use different units of measurement and at least one unit is a "shifted units". The most emblematic examples are arithmetic operations on temperature measurements in Kelvin et Celsius degrees, but they are not the only examples.
 
-* _"Convert the unit of second operand (B) in the units of the first operand (A)"_ — break addition commutativity and associativity.
-* _"Interpret the first operand (A) as a measurement and the second operand (B) as an increment"_ — break addition commutativity and associativity.
+* _"Convert the unit of second operand (B) to the units of the first operand (A)"_ — this rule breaks addition commutativity and associativity.
+* _"Interpret the first operand (A) as a measurement and the second operand (B) as an increment"_ — this rule breaks addition commutativity and associativity.
 * Other rules have been explored in issue [#95](https://github.com/unitsofmeasurement/unit-api/issues/95).
 
 
 ## 6. List of arithmetically consistent rules
 
-I believe that the only rule compliant with arithmetic laws _in current API_ (possible API change is a separated discussion) is:
+I believe that the only rule compliant with arithmetic laws _in current API_ (possible API changes would be a separated discussion) is:
 
 * _"Perform calculations **AS IF** all values were converted to system unit before the arithmetic operation."_
    * Note 1: it does not mean that the _result_ must be in system unit; implementations are free to return whatever _equivalent_ quantity they wish.
    * Note 2: it does not mean that implementations _must_ convert all values to system unit. Implementations are free to use whatever strategy produce _equivalent_ results.
 
-Alternatives rules can be proposed. If we can not find an arithmetic law violated by the alternative proposal, the alternative will be accepted as a valid choice for consideration. But until now I'm not aware of any alternative that do not involve API change.
+Alternatives rules can be proposed. If we can not find arithmetic laws violated by the alternative proposal, the alternative will be accepted as a valid choice for consideration. But until now I'm not aware of any alternative that do not involve API change.
 
 
 ## 7. Consequences of arithmetically consistent rules
 
-Acknowledge that the consequence of applying arithmetically consistent operations _without API change_ is that 1°C + 2°C = 276.15°C and 2*1°C = 275.15°C. Acknowledge that there is no arithmetically consistent alternative found so far. Acknowledge that even if counter-intuitive, this is an unavoidable mathematical consequence _unless we change the API_.
+Acknowledge that the consequence of applying arithmetically consistent operations _without API change_ is that 1°C + 2°C = 276.15°C and 2×3°C = 279.15°C. Acknowledge that there is no arithmetically consistent alternative found so far. Acknowledge that even if counter-intuitive, this is an unavoidable mathematical consequence _unless we change the API_.
 
 **Note:** while counter-intuitive, above-cited consequences on temperature measurements are actually consistent with thermodynamic laws.
 
