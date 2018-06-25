@@ -1,11 +1,11 @@
 = Units of Measurement API Wiki =
 
- [https://jcp.org/en/jsr/detail?id=363 JSR 363 detail page] 
+ [https://jcp.org/en/jsr/detail?id=385 JSR 385 detail page] 
  [http://unitsofmeasurement.github.io Units Of Measurement GitHub page] 
 
  Gitter (a Chat system for GitHub)
-  * [https://gitter.im/unitsofmeasurement/unit-api Gitter Chat for JSR 363 API] 
-  * [https://gitter.im/unitsofmeasurement/unit-ri Gitter Chat for JSR 363 RI] 
+  * [https://gitter.im/unitsofmeasurement/unit-api Gitter Chat for Unit API] 
+  * [https://gitter.im/unitsofmeasurement/indriya Gitter Chat for the RI] 
   * [https://gitter.im/unitsofmeasurement Gitter Chat for EG Members] 
 
 ----
