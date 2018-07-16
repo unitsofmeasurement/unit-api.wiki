@@ -70,7 +70,7 @@ Acknowledge that the consequence of applying arithmetically consistent operation
 **Note:** while counter-intuitive, above-cited consequences on temperature measurements are actually consistent with thermodynamic laws. For example thermodynamic equations work with temperatures in Kelvin, not in Celsius. So the temperature have to be converted in Kelvin before to be used in an equation like E = 1.5\*k\*T (section 4 above) in order to be physically valid.
 
 
-## 8. How to reduce surprise for the users
+## 8. How to reduce surprises for users
 
 If the group does not want to expose users to results like "1°C + 2°C = 276.15°C", we have a limited number of options. The remaining of this page list all options proposed so far (this section will be edited if new options are proposed), excluding arithmetically inconsistent options:
 
