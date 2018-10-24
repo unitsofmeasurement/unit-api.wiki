@@ -77,5 +77,5 @@ If the group does not want to expose users to results like "1°C + 2°C = 276.15
 * Declare 1°C + 2°C as an invalid operation.
    * **Problem 1:** adding temperature measurements is a valid operation when computing an average temperature, computing interpolations or applying thermodynamic formulas.
    * **Problem 2:** declaring 1°C + 2°C as an invalid operation would introduce an asymmetry with subtraction, where 2°C - 1°C is a valid operation.
-* Encourage implementations to return the result of 1°C + 2°C in Kelvin instead then Celsius degrees. Users may guess more easily what is happening if they see 549.3 K instead of 276.15°C.
+* Encourage implementations to return the result of 1°C + 2°C in Kelvin instead of Celsius degrees. Users may guess more easily what is happening if they see 549.3 K instead of 276.15°C.
 * Introduce API change for allowing implementations to differentiate _measurements_ from _differences_ (or increments). The API change may be a new type or an enumeration value; any solution that allow `Quantity.add(Quantity)` to know for example that the 2°C value in "1°C + 2°C" is an _increment_ rather than a _measurement_ may fit. Details of such API change would be a separated discussion.
