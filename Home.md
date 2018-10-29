@@ -1,4 +1,4 @@
-= Units of Measurement API Wiki =
+Welcome to the **Units of Measurement API** wiki!
 
  [JSR 385 detail page](https://jcp.org/en/jsr/detail?id=385) 
 
