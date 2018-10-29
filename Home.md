@@ -4,6 +4,8 @@ Welcome to the **Units of Measurement API** wiki!
 
  [Units Of Measurement GitHub page](http://unitsofmeasurement.github.io) 
 
+ [Contribution Guide](Contribution-Guide)
+
  Gitter (a Chat system for GitHub)
   * [Gitter Chat for Unit API](https://gitter.im/unitsofmeasurement/unit-api) 
   * [Gitter Chat for the RI](https://gitter.im/unitsofmeasurement/indriya) 
