@@ -1,16 +1,17 @@
 = Units of Measurement API Wiki =
 
- [https://jcp.org/en/jsr/detail?id=385 JSR 385 detail page] 
- [http://unitsofmeasurement.github.io Units Of Measurement GitHub page] 
+ [JSR 385 detail page](https://jcp.org/en/jsr/detail?id=385) 
+
+ [Units Of Measurement GitHub page](http://unitsofmeasurement.github.io) 
 
  Gitter (a Chat system for GitHub)
-  * [https://gitter.im/unitsofmeasurement/unit-api Gitter Chat for Unit API] 
-  * [https://gitter.im/unitsofmeasurement/indriya Gitter Chat for the RI] 
-  * [https://gitter.im/unitsofmeasurement Gitter Chat for EG Members] 
+  * [Gitter Chat for Unit API](https://gitter.im/unitsofmeasurement/unit-api) 
+  * [Gitter Chat for the RI](https://gitter.im/unitsofmeasurement/indriya) 
+  * [Gitter Chat for EG Members](https://gitter.im/unitsofmeasurement) 
 
 ----
- [http://www.unitsofmeasurement.org Units Of Measurement 0.6 (legacy) site] 
+ [Units Of Measurement 0.6 (legacy) site](http://www.unitsofmeasurement.org) 
 
 ----
 Other Links
- [http://www.jpaulmorrison.com/physunits.shtml Physical Units by J.P. Morrison (inventor of Flow Based Programming)] 
+ [Physical Units by J.P. Morrison (inventor of Flow Based Programming)](http://www.jpaulmorrison.com/physunits.shtml) 
