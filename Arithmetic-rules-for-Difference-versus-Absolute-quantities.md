@@ -83,6 +83,17 @@ Let:
 Assuming commutativity of addition and multiplication, and let
 `X - Y === X + (-1 * Y)`
 
+### Additions and subtractions
+
+* `A ± D -> A` … 2°C + Δ3°C = 5°C
+* `D ± A -> A` … Δ2°C + 3°C = 5°C
+* `D ± D -> D` … Δ2°C + Δ3°C = Δ5°C
+* `A ± A -> A` … 0°C + 0°C = 273.15°C (discussed later)
+
+Arithmetic law checks:
+* `A ± D` = `D ± A`
+* `A + -1*D` = `A - D`
+
 ### Scalars
 
 * `A * scalar -> A` … 0°C * 2 = 273.15°C
@@ -91,17 +102,6 @@ Assuming commutativity of addition and multiplication, and let
 * `A / A -> scalar` … by converting operands to system unit = Kelvin  
 * `A / D -> scalar` … by converting operands to system unit = Kelvin  
 * `D / A -> scalar` … by converting operands to system unit = Kelvin  
-
-### Additions and subtractions
-
-* `A ± D -> A` … 2°C + Δ3°C = 5°C
-* `D ± A -> A` … Δ2°C + 3°C = 5°C
-* `D ± D -> D` … Δ2°C + Δ3°C = Δ5°C
-* `A ± A -> ?` … (discussed later)
-
-Arithmetic law checks:
-* `A ± D` = `D ± A`
-* `A + -1*D` = `A - D`
 
 ### Multiplications and divisions
 
