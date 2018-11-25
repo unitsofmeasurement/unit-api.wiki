@@ -1,12 +1,4 @@
-This page is adapted from [Andi's page on Indriya](https://github.com/unitsofmeasurement/indriya/wiki/Arithmetic-Rules-for-Difference-vs-Absolute-Quantities-(DRAFT)). Differences are:
-
-* `UNIFIED` characteristic omitted.
-* `ArithmeticCharacteristic` renamed `MeasurementType`.
-* `DIFFERENCE` renamed `INCREMENTAL`. If found "incremental" used on [this site](http://www.bogen-electronic.com/en/magnetic-measurement-solutions/technology/absolute-and-incremental-measurement.html) and it seems to fit well our purpose. At least, it carry better the meaning of the sign (a negative value is a decrement).
-* `ArithmeticPolicy` replaced by `LevelOfMeasurement`.
-* `ABSOLUTE` and `INCREMENTAL` (or `DIFFERENCE`) defines the behavior of unit conversions.
-
-Arithmetic rules and unit conversions are exemplified with `Temperature` but applies more generally. 
+This page is adapted from [Andi's page on Indriya](https://github.com/unitsofmeasurement/indriya/wiki/Arithmetic-Rules-for-Difference-vs-Absolute-Quantities-(DRAFT)). Differences are [documented on issue 140](https://github.com/unitsofmeasurement/unit-api/issues/140#issuecomment-441481488). In this page, arithmetic rules and unit conversions are exemplified with `Temperature` but applies more generally. 
 
 # Quantity and Unit properties
 
@@ -137,7 +129,7 @@ This is a non-intuitive case. Intuitively we would expect `A - A -> D` because s
 This require a new difference operator (other than `Quantity.subtract` to allow for the intended use-case of generating a `INCREMENTAL` quantity from 2 `ABSOLUTE` quantities:
 
 * `Q1.subtract(Q2)` … 5°C - 4°C = -272.15°C
-* `Q1.difference(Q2)` … 5°C - 4°C = -1°C
+* `Q1.difference(Q2)` … 5°C - 4°C = Δ1°C
 
 
 ## API extension
