@@ -1,6 +1,6 @@
 ## How to Join this Project
 
-* Become a [JCP](https://www.jcp.org/) member (for all changes to the **Spec** or **API/Java code**, helping e.g. with the Maven POM to upgrade a dependency, would work if you are not a JCP member yet)
+* Become a [JCP](https://www.jcp.org/) member (for all changes to the **Spec** or **API/RI code**, helping e.g. with the Maven POM to upgrade a dependency, would work if you are not a JCP member yet)
 * Apply for membership to [JSR-385](https://www.jcp.org/en/jsr/detail?id=385)
 
 ## Copying the Source Code and Compiling it
