@@ -2,7 +2,7 @@ This page is adapted from [Andi's page on Indriya](https://github.com/unitsofmea
 
 # Quantity and Unit properties
 
-Assuming `MeasurementType` enumeration with two values (`ABSOLUTE` and `INCREMENTAL`) being a property of `Quantity`:
+Assuming `MeasurementType` enumeration with two values (`ABSOLUTE` and `INCREMENTAL`/`RELATIVE`) being a property of `Quantity`:
 
 ```
 /**
